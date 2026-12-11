@@ -1,0 +1,963 @@
+Hey, welcome to the Every Podcast.
+
+I'm Natalia Quintero, and this week, are we in an AI bubble?
+
+Will England, who runs an $18 billion hedge fund called Walleye Capital, says we expect to spend 3.5% of GDP over the next five years on this build-out.
+
+That's more than we spent on highways and electricity.
+
+At Thesis, I asked him and Sequoia's Lauren Reeder where the return on all that spending is coming from.
+
+Vol says AI is close to solving math and code, which feels true, but that doesn't necessarily mean that it's going to then solve the markets.
+
+Lauren, by comparison, thinks that it actually might be exactly how AI gets into the real world.
+
+Let's get into the conversation.
+
+So really excited to be joined by Lauren Reeder, who is a partner at Sequoia Capital.
+
+And there she invests in early stage and seed companies.
+
+Before Sequoia, she spent years building with product leadership roles at Segment and Twilio.
+
+And she's also worked with companies from their first check to later rounds, including Anthropic, who we actually have a lot of friends here from Anthropic today.
+
+We also have Will England, who is the CEO of Walleye Capital and the chief investment officer there as well.
+
+It's an $18 billion hedge fund funding about 100 strategies.
+
+He's also one of the most AI-filled people we've ever worked with.
+
+And when companies ask me about what it looks like for leadership to implement AI, the first person I think of is Will.
+
+He, I think, has done a uniquely phenomenal job making AI a useful tool at his company.
+
+So if any of you find him and have questions about that and are running large companies, I would recommend asking him about that.
+
+So we have the public and the private markets represented here.
+
+And I think one of the questions that this particular conversation intends to sort of dig into is what needs to be true for the prices in AI broadly to make sense?
+
+Lauren?
+
+I mean, look, one thing that's been phenomenal about the last five years is...
+
+from the private markets, we've seen companies scale faster than they ever have.
+
+You have companies like Anthropoc raising at $800 billion earlier this year.
+
+You have,
+
+companies that have reached scales much faster than anyone ever expected.
+
+And I think that with that, with like a few examples in the market of this, I think a lot of people are dreaming very about what they can do.
+
+There's a lot more opportunity of people trying to follow in those footsteps.
+
+I think there is a lot of opportunity and some of it's being realized and it's not, but with thousands of people going after this set, some people are gonna work and some things are not.
+
+And I think not telling the difference, that's really the challenge.
+
+Well, we find there's often a pretty significant disconnect between how the private markets might mark something and then what happens when it actually reaches the public market.
+
+So how are you thinking about pricing and evaluating AI and AI companies?
+
+I'm really glad I'm not a venture capitalist.
+
+That's how it is.
+
+So just for context, and I might be the only person here that works in the environment.
+
+So what we do in our world, first of all, not a normal hedge fund, there's a few business models out there like us where we run a very diversified book.
+
+I'm a mathematician, unfortunately, by background.
+
+And so what I do, a lot of it is about thinking in distribution of outcomes as opposed to a spot estimate.
+
+And the reason I really would not enjoy being a venture capitalist is a lot of that business is about working with people that are going to make, in some cases, pretty outlandish, almost binary claims.
+
+Like, this is going to happen.
+
+That is not going to happen.
+
+And when you work in what I call the real world of actual prices moving up and down every day, you have to think of the distribution of outcomes as opposed to just a spot estimate.
+
+And I find that people really confuse us, too, actually.
+
+So I appreciate what you're saying, and I'm very AI-pilled.
+
+I think there's a lot more people AI-pilled than me, but I have the benefit of being the devil and dictator of not a small business, so we can just sort of do things.
+
+So that's been pretty fun with a lot of resources.
+
+But yeah, generally speaking,
+
+I'm both very bullish and optimistic, and at the same time, pretty skeptical of a lot of stuff that's out there, because it's not all gonna work.
+
+Things are gonna be very spiky.
+
+Someone that has my seed at an even larger fund recently got a lot,
+
+lot of commentary for saying we are almost certainly in a bubble.
+
+I very much agree, but it's not evenly distributed.
+
+And so actually doing the work to understanding what's real or what's not, as opposed to the sort of the outlandish claim of like, everything's going to totally be okay.
+
+And the unicorns are going to magically fall from the side.
+
+I'd like to see more people think like that.
+
+Cause that is the way the actual real finance works when you have, you know, marked market traded glasses.
+
+So yeah.
+
+And how is that reflected in, in, you know, the investments that you're making as,
+
+or the way that you're thinking about the strategies that you back at Walleye?
+
+Sure.
+
+There's a portion of what we do, which is, you know, heavily driven by computers.
+
+So we don't care.
+
+You know, it's very short term.
+
+We're not thinking of sort of big, big themes all the way out to a spectrum.
+
+You know, we back a lot of people that are thinking, you know, as investors.
+
+And I'd almost say like people in private markets, they're allocating risk.
+
+I wouldn't even say that's like investing, which is still very, very hard to do.
+
+But effectively, you're aiming at a target that's,
+
+very, very far downrange.
+
+So you're really allocating risk, which you've got to be right.
+
+And that's the whole thing.
+
+Investors in the public markets can move their feet around a lot.
+
+And so when you're investing in that type of environment, there's a sense of...
+
+getting the fundamentals right about where's the value actually accruing.
+
+And we can talk about that.
+
+It's interesting because the NASDAQ is down 5% right now.
+
+So remember, it doesn't always go one way.
+
+But there's also this tactical element of what is already priced in, which is why I think your question is an interesting one of like, you can be right in terms of what's going to happen in the real world and still lose a lot of money in financial assets if you get the timing wrong.
+
+And so I really asked the question of, if something seems obvious and other people know that, then that might not actually be a good idea.
+
+So what do we actually do?
+
+And what are those teams are doing?
+
+Like we run relative value books.
+
+You know, people are long stacks or short stacks.
+
+I would argue doing the service of bringing sanity to the market as a whole, people have different views on that.
+
+But the overall idea is, is allocating capital towards businesses that over time are going to, you know,
+
+perform compound earnings, grow.
+
+There's going to be tailwinds and businesses that are,
+
+If you don't think you'll do that, then you don't have exposure to, in some cases, have exposure to them networking.
+
+But the reality of how you do that day to day, like it's a lot of game theory, a lot of game theory.
+
+So you can't just have these long-term thesis and close your eyes, you'll absolutely get your face ripped off.
+
+So there's sort of that aspect, thinking about the investment process, and then there's also elements of like what I do, we have about 500 people, a lot of high powered, highly paid, very nerdy people.
+
+And so we wanna make them as productive as possible.
+
+So there's huge aspects of everything from how we make
+
+everyone just more productive, like a lot of companies, and generally speaking, be AI native, all the way out to some of our human fundamental driven processes, how do we replace either aspects or all of what they're doing with a robot?
+
+Like that's becoming more and more of a real thing as the corporate information that humans use to make fundamental decisions is now machine readable.
+
+So things in all of the above, in terms of how you think about the overall investment environment that includes other people doing the same thing.
+
+Then also, how do you sharpen the spear to make your own processes as effective as possible?
+
+I mean, this is one of the things that Sequoia does so well, is sort of like asking the so what, right?
+
+And I'd be curious, what was the so what that led to some of the investments that you've made and backed today?
+
+Yeah.
+
+And what do you think is the so what that you're looking for next?
+
+Yeah, so when I invest, I invest very early typically in companies.
+
+And so I look for founders who have lived in a problem, who understand it, who have depth in a market.
+
+Some examples of that are I work with a company called Sale Research.
+
+It's a company in the inference market.
+
+The founder, Neil Mova, grew up with a mom working at Intel.
+
+He grew up with chips around the table.
+
+He then, in college, studied and worked at NVIDIA every single summer to go deeper in different parts of the chip stack.
+
+And then he was one of the first hires at Together, one of the first inference and compute platforms of startups in the Bay Area.
+
+And he saw as the inference market grew, actually, it's not a monolith.
+
+There's a lot of different opportunities, different types of workloads, different types of infrastructure that needs to be built out as we have a diversity of different use cases and products being built with AI.
+
+And so he decided to start this company, Sail Research, last fall to tackle and build infrastructure specially purposed for agents.
+
+which we think will become the majority of workloads.
+
+It's not just chat anymore.
+
+And so I really loved his depth and he had thought about this problem really from when he was a kid and had very unique insights into both how the world was evolving and what gaps were in the market today.
+
+And so when I look at, so what?
+
+Why does this company matter?
+
+Why does this founder matter?
+
+I look for,
+
+I look for the different opinion, a unique insight in where the world's going.
+
+And I look for that grounded inexperienced or in a person who's developed a very different point of view than the other things that we see in the market today.
+
+And I'm curious, Lauren, how are you...
+
+I mean, it's a big bet to make, right?
+
+Considering that the world is changing so quickly, the needs of agents, the needs of people.
+
+How do you know that that is the bet to make and not something else?
+
+So when you invest in a founder, you really have to trust them to make a thousand right decisions.
+
+And...
+
+When we invest, we're on a 10-year journey.
+
+We are not able to, we're not in or out like you are in the public markets.
+
+And so you want to find a person, you want to want to spend a lot of time with that person, make sure that they are someone that you believe in.
+
+And I think at a certain point, you do have to, you're never going to have perfect answers.
+
+It's very easy to come up with a reason to say no to every investment, or you have to look for like, what are the core reasons to say right?
+
+and make sure that those are strong, and then jump in with two feet and do the best you can to help that founder along the way.
+
+One of the things that came up when we were preparing for this was this expectation that AI will impact different industries in different ways.
+
+So there's coding, which is a closed loop system, right?
+
+Sort of like it's an answer, it's right or wrong.
+
+and we don't have data or equal potency for other aspects of the economy.
+
+Where do you expect AI to kind of go next, right?
+
+It's kind of solved software and a lot of engineering.
+
+What do you expect to see next?
+
+I'm sure we see different pieces of it.
+
+Yeah, I have a lot of thoughts on this.
+
+So I have a math nerd by background, unfortunately.
+
+And so I think it's really cool that we basically just bulk solve math, that's awesome.
+
+That's a closed system, that's very different than an open system or open game, which is the real world.
+
+And so what I get really annoyed about right now is people take a lot of the advances in coding and the math stuff recently.
+
+Again, really, really cool.
+
+And then extend it out to everything.
+
+And everything doesn't work that way.
+
+Like, there's a lot of things that probably do fit into that paradigm.
+
+A lot of things that don't.
+
+The real world is messy.
+
+The physical world is messy.
+
+You know, with I do, again, like, you're interacting...
+
+When you're trading in markets, it's an open game where your participation in the game actually changes the output of the game.
+
+So to say that all of a sudden we're going to...
+
+People have said that for a long period of time.
+
+And there are aspects of trading right now that are closer to being solved on the shorter timescales.
+
+But still, it's a very iterative, highly stochastic problem.
+
+So I think if you've worked through that lens of like you can't just, it's like being intellectually lazy.
+
+Like, oh, we did this, therefore we can do that.
+
+Like actually think under the hood, does that make sense or not?
+
+So areas that are closer to being deterministic with underlying stable distributions
+
+Yeah, a machine probably can do a really good job with someone with that, especially things that don't interact with the real world, the physical world.
+
+But once you start going down the avenues of, you know,
+
+All the claims of this is what we're going to do and effectively things touching biology, like biology is really hard.
+
+Yeah, let's just be realistic about that.
+
+It is really hard.
+
+Let's not just assume that we're going to cure all disease in the next couple of years.
+
+I think that's responsible to say.
+
+I would just say that.
+
+I think there's a lot of reasons to be optimistic, and generally speaking, my default for a lot of these things is that the direction of travel is correct.
+
+The timelines are probably longer than people think, and they're also difficult to predict, and in some cases are going to be shorter as well, but generally speaking, probably longer than the hyperbole that's out there.
+
+And also same thing in the physical world.
+
+Like, yeah, for better or worse, like I spent a lot of time in a helicopter.
+
+We should all have flying cars.
+
+It's great.
+
+We should definitely do that.
+
+Why don't we have flying cars?
+
+There's a lot of reasons why.
+
+Physically, it's possible to do that.
+
+But why don't we?
+
+I don't know.
+
+My wife is a radiologist.
+
+My mom was a radiologist, which is embarrassing.
+
+In fairness, I married her before she became a radiologist.
+
+But people have been talking about radiologists going away for, I'm not kidding, like 30 years.
+
+And they're not going away.
+
+They're not going away anytime soon.
+
+And it's not a technical problem.
+
+It's just because there's this immune system that doesn't want that to actually happen.
+
+And so I just think people need to think a little bit more and not just extend like really cool solution in this area therefore automatically applies to helping to something else.
+
+Yeah.
+
+So I think I would actually take a slightly different point of view.
+
+Okay, that's good.
+
+Which is, I agree with you around if we have verifiable tasks, models get better much faster there.
+
+But I think one thing that's been very interesting to see is the models we'll take,
+
+because they can code very well.
+
+The ability to write code and control software is actually able to apply across a bunch of different areas outside of what's traditionally thought of as software.
+
+So if I look at robotics and the control systems in robotics,
+
+The models can do a really great job of actually writing and controlling machines to then automate new tasks or do different work than they were able to before.
+
+I work with a startup that is building in robotics, and they had started very early at DeepMind, working on DeepMind robotics years ago, early in the field.
+
+And when they set up their first robotic arm in the stack to control it,
+
+They said it took them about six months to get everything right a couple years ago.
+
+With this new startup company that they started, it took them two weeks because they knew how to write, how to set up the parameters of the control systems and then models filled in the rest.
+
+And so I think in labs, a lot of these machines have control systems and software.
+
+And so you can see, I think...
+
+AI get applied to a much broader swath of use cases.
+
+And you can see progress in a lot of areas that are necessarily
+
+traditional software.
+
+And I think like, we'll see a lot of gains there.
+
+Yeah.
+
+So I, as you peel back, I would agree with that, generally speaking.
+
+And I think it's possible.
+
+And then you get into other issues of like, okay, now we're talking about how do we scale?
+
+How do we manufacture?
+
+You got into some real world physical constraints that you can't just solve digitally.
+
+And so that's what I mean.
+
+Like there are, there are still going to be bottlenecks and people don't necessarily think through the whole chain of like this happened, therefore this and therefore that.
+
+So then it's a smooth exponential on Europe to exponential going on forever.
+
+And generally speaking, that's not the way real life works.
+
+And so, um,
+
+Yeah, I mean, I agree that's a real use case, but I was talking to someone last night who was talking about the problem of building a robot to pick fruit from a tree.
+
+Sounds pretty simple, but actually do that, like kind of hard.
+
+It's a very delicate thing.
+
+Like the margin for error is relatively small.
+
+And like, that's considered a hard problem.
+
+Okay, then once we solve that, great.
+
+Is that going to,
+
+It doesn't mean we'll have apple pickers everywhere, but robots.
+
+Yeah, right.
+
+And so, like, let's just... Yeah, and does that even economically make sense?
+
+Do we want to actually manufacture that or not?
+
+So I just think it's a little more complicated than some of the very simplistic narratives that are out there sometimes.
+
+We're going to open it up to the audience for some questions.
+
+I see a question right here.
+
+I'll try to split the difference between you.
+
+So where it's a value here at BC?
+
+You're super bi-permative right now.
+
+How much time do you guys spend thinking about...
+
+I'll repeat the question for the live stream and anyone who couldn't listen up there.
+
+The question was, how do you think about terminal value for both of the types of investing that you do?
+
+Sure, and I'll give the answer in the context of what I do for my firm, but then also personally I invest in all sorts of things.
+
+as well.
+
+Generally speaking, because of my background, it's not going to be a surprise.
+
+I like businesses that make money, where there actually is something that's more tangible, where it's asset-based.
+
+That's going to naturally be more attractive to me.
+
+And that's just what's worked, it's workly.
+
+When I do get into either investing in funds that look like what she does for companies as well, then that's a little bit more of what you consider.
+
+I'm betting on people, I'm betting on teams, and it's hard to assess.
+
+So, but no, we model things out a lot, sort of professionally in terms of, is this a real business or not?
+
+Because generally speaking, there's a lot more data on it.
+
+It's much more possible, as opposed to just, I'm gonna bet on a dream.
+
+Yeah.
+
+We think less about terminal value and more about market opportunity, and size of the TAN, how big something can get.
+
+Because when you're starting, you're two people in maybe a proverbial basement.
+
+And so,
+
+it's more about execution and having the right insight in a fruitful or growing area than necessarily getting down to exactly the size, the end value that we think will come.
+
+a decade or two later.
+
+If we think about Nvidia investing in it, we invested this seed about 25 years ago.
+
+No one would have predicted exactly the terminal value today.
+
+They've moved into new markets, which is part of the magic.
+
+And so we want to find founders that can move and create new markets for themselves.
+
+Yeah.
+
+And both are rational.
+
+And that's what's part, right?
+
+And so when do you actually know that?
+
+Or which lines to apply?
+
+Just because it happens to something else, like that's the problem.
+
+So people extend, well, it happened here, it can happen there.
+
+And if you just look at the law of large numbers, like okay, the number of,
+
+great companies out there has probably gone up a lot, but has it gone up 100 times or whatever sort of the math would think, like maybe not.
+
+So just actually being able to discern a little bit in one case you're in, like it's highly logical for her to take that approach and for me to take more of an approach and more data companies be like, yeah, I'm not so sure.
+
+Like there's a little bit more of a financial energy exercise than what could magically happen, yeah.
+
+Actually, just along these lines, one of the things that you talked about, Lauren, is some companies, some founders that are pulled by a market versus those that are kind of building into a market.
+
+Can you speak a little bit more to that related to this question?
+
+Yeah, I mean, there are a lot of new markets that are created, especially right now as we have such strong technology creating new opportunities.
+
+There are founders that are harnessing that technology into a new market.
+
+And we see...
+
+That has been a very fruitful way to build a company in the last five years.
+
+I think, however, you also see markets where, especially in consumer, where if you find the right form factor, like we invested in a company called Instinct that I use almost every day and they figured out the right form factor.
+
+Finally, the technology came to me so that agents can actually do work on your behalf.
+
+It can use any, it can book any restaurant for me.
+
+and do anything, and there, once you get the right form factor, customers are pulling it out of their hands.
+
+And so most of the best companies have both a push and a pull, but we see both dynamics right now.
+
+Okay.
+
+Another question over here.
+
+Hi, sorry, this is mostly for Lauren, but Will, if you have a, if you please share.
+
+Given how concentrated the labs, like Anthropics, revenue is in a very small number of companies in that economy, do you have a view for what is missing for the bigger AI diffusion trade, or what is gonna be unlocked to build out a more mature, long tail ecosystem of AI revenue?
+
+I mean, we see across our portfolio a lot of companies building on top of models, whether they're from the Frontier Model Labs or from open source.
+
+You look at companies like Harvey, Pace, Serval, Profound, all are finding, working from the customer back, trying to understand for a given market, a given customer, or set of customers, what problems they need solved.
+
+And then they build, they take the models and they fit that into exactly the right use case for each company.
+
+Kind of like, how do you build the glove that's intuitive for each of these customers to use in their own market, in their own workflows, in their own day-to-day?
+
+And so I think they're the ones solving this diffusion gap, as we talk about, between where is technology and what's actually in people's hands and what are they able to use?
+
+And so we see a huge ecosystem of companies being built to solve problems for the customer back.
+
+So I have thoughts on this, and I think part of your question is like, where's all the return to come from?
+
+I'm guessing someone's going to ask the return question.
+
+So let's just talk about it, because it's kind of fun.
+
+Because this is a big unknown.
+
+This is why the public markets are a little schizophrenic right now.
+
+So as a country, we're spending 3.5% of GDP on collectively the build-out over the next five years in projected numbers.
+
+So just thinking like big macro picture.
+
+So where's all that return going to come from?
+
+That is larger than the internet.
+
+It's larger than highways, electricity, canals.
+
+Most of them combined, actually.
+
+So it was just some basic math.
+
+It's like, okay, you've got to believe a lot, which it could happen, right?
+
+But that's, like, big picture, why are people starting to question that?
+
+You know, why...
+
+Paul is a great example, right?
+
+They've been sort of smack dab in the middle of financing a lot of this stuff.
+
+Chief of Anand just comes out and be like, ah, other than tech companies, no one's really getting benefit from this.
+
+It's probably a little extreme in my opinion.
+
+But generally speaking, that's a very healthy, natural debate to have.
+
+So you think big picture, we're still in this world of all the money, all the returns.
+
+Generally speaking, they're going to hardware makers for people that have access to compute.
+
+Like why does the computer aid actually work?
+
+I know a lot about the computer aid.
+
+It's basically like you go and you buy the machines.
+
+It actually has the space, but you buy the machines for a certain rate, then you rent out to another person, you rent out to another person, and you get about five, six times inflation by the time you get in the end of the day.
+
+Like you can make a lot of money doing that, but is that generally speaking, adding to total factor productivity in society?
+
+That's a big unknown question.
+
+And so like what you're asking in terms of like, okay, we either have this concentration, and generally speaking, how are people benefiting?
+
+Like, that's what we're all going to figure out.
+
+And it's not a certainty that would just magically happen.
+
+Like, 3%, 4% of GDP is a massive fucking number.
+
+Yeah.
+
+I'm going to get a question right here.
+
+for both of them and Lauren.
+
+So we're speaking of terminal value.
+
+What do you guys think of all the companies that are building humanoids and robotics?
+
+I think the analogy a lot of people make is automobiles.
+
+Like automobiles change the world.
+
+They aren't great businesses, they're very capital intensive and they aren't differentiated.
+
+Is your question on humanoids?
+
+Robotics, hardware, robotics makers generally, where it's capital-intensive businesses, but aren't necessarily differentiated.
+
+Humanized is fun.
+
+I love talking about humanoids.
+
+And I do love Neon.
+
+I used to work for his best friend.
+
+So I really do love Neon.
+
+But I also am like, yeah.
+
+Yeah.
+
+are we really going to have, uh, robots walking around with like, be cool with that.
+
+Even from a legal liability perspective, it's going to take a lot of time.
+
+Like people actually really need to think like practically speaking, like the whole, I'm going to have a robot folding laundry.
+
+And that's like the use case for robot.
+
+Like, sorry, it's a rant, but it's so quite stupid.
+
+Um, I would personally buy a robot that folds my laundry.
+
+Okay.
+
+Until he like falls over and lands on your foot and go to the hospital.
+
+Like there's like real reasons.
+
+But generally speaking, like capital intensive businesses, um,
+
+It depends, man.
+
+It depends.
+
+Ultimately, why do you have value as a business?
+
+If you can do something, it's really hard.
+
+Yeah, SpaceX.
+
+It's a capital-intensive business.
+
+If you can go down to Starbase, it's actually pretty inspiring as a human to be like, holy shit, we can still do this.
+
+It's really cool.
+
+There's a lot of physical things and machinery, and it's worth a lot of money because it's really fucking hard.
+
+There's a lot of other things like why do people hate building data centers right now?
+
+Do you know how the data strand actually gets built once you get the permits?
+
+Like all of the slabs, the walls, they're prefab elsewhere.
+
+They come in on a truck, they get slapped up.
+
+This is general construction finance.
+
+It's basically worth nothing.
+
+What's worth a lot is the electricity contracts and the fact that you're allowed to do that.
+
+So it really just depends what people are talking about.
+
+And so if you actually have a differentiated manufacturing process, you're doing something hard, you're generally going to be allowed to retain value over a period of time.
+
+And if you don't, then you won't.
+
+But it's not as simple as just like, oh, capital-intensive business or not.
+
+If something's really hard and it's capital-intensive and no one else can do it, then that could be some of the best business in the world.
+
+Yeah, there's elements of that too.
+
+Yeah.
+
+Yeah, I agree.
+
+You just have to look for where are the modes and how much value can you capture, even if it may be a lot of upfront cost.
+
+Yeah.
+
+Yeah.
+
+I'm curious to ask about the Anthropic S1 and what do you see that others are not seeing?
+
+So I'm going to preempt this.
+
+She can't talk about it for actual reasons.
+
+Apologies.
+
+Well, I'll pretend Lauren isn't here for a minute.
+
+Yeah, and I know the rule of the lap because we have a very active capital markets desk.
+
+So listen, it's going public.
+
+Generally speaking, Anthropics is under-owned by institutions.
+
+That's just a fact.
+
+Like look at SpaceX.
+
+SpaceX was private for so long, a lot of...
+
+a lot of institutions own it for a long period of time.
+
+Generally speaking, it's not true.
+
+So is the IPO gonna work or not?
+
+Maybe, I don't know, that's a slightly different question than what do you think about the business.
+
+There's a lot of interesting things in there, but yeah, we'll see what happens again.
+
+It's gonna be fun, actually.
+
+When things go live, it's a different animal.
+
+Yeah, go for it.
+
+Okay, this is actually our first question.
+
+So I'm super AI-pilled, but one of the things I worry about are the drivers of demand.
+
+So right now, everyone is so compute constrained.
+
+We can't build enough data centers.
+
+But I'm worried that a lot of that demand is from VC-backed startups that might not be sustainable businesses, and then we might have an oversupply of compute.
+
+How do you guys think about that?
+
+Well, there's thousands of venture-backed startups.
+
+Some of them will work, some of them won't.
+
+I think the beauty of venture is
+
+And the beauty of building a company is that when the ones work, they attract more capital and they can really hit escape velocity and drive a lot of returns on their own and drive a lot of usage and a lot of value.
+
+But if you're not driving value, they won't raise more funding and it won't work at a certain point.
+
+And so there's a naturally correcting ecosystem.
+
+I think right now maybe the correction mechanisms are slower than they may be at certain times in the market.
+
+I do think that when we talk to the users of companies like Harvey or Pace and Insurance Regal, they're getting a lot of value from tokens today.
+
+And we're still very early in the adoption of a lot of these companies and a lot of these tools that are used to help people do their jobs, not to say replace jobs.
+
+And so...
+
+I look at the tokens that are available to do.
+
+We're already running limits.
+
+And yet I see the demand across a wide range of companies across our portfolio.
+
+And I think we still have a ways to run there.
+
+Um, it's not going to be uniform.
+
+Not everything will work, but I think we see signs.
+
+A lot of things are working very well.
+
+Uh, so again, you just got to pack the multiple levels, right?
+
+So generally speaking, a lot of signs that we're going to be compute constrained, at least through next year, probably 2028.
+
+And then we'll see what happens with some of the new capacity coming online.
+
+Um,
+
+That's a little bit of my own, but generally speaking, a lot of these projects are already going to be built.
+
+It's just something really speculative stuff that could change.
+
+So where's that coming from?
+
+I would actually agree with you.
+
+So the way it really works, taking aside the big labs, and I know this, I own fancy liquid cool data center space with foot diameter pipes in the ceiling.
+
+If you haven't seen one of these places, it's wild.
+
+You should definitely go see it.
+
+And people come to me and be like, I want your space.
+
+But by the way, can you buy GPUs for me?
+
+And then I'll rent them out for you.
+
+That's effectively the trade that Elon is doing right now.
+
+It's a license to print money if you actually have the fancy liquid cool space.
+
+And then what really happens is someone buys that from you, and then they simplify it down, simplify it down, effectively into a WeWorking model where it's like, okay, if you're a developer, like a VC-backed startup, you're not going to have either the budget or the IT infrastructure to get the stuff yourself, so you just pay whatever.
+
+Because you raise money from someone to do something, and so you have to try to make it work.
+
+That is what's driving a lot of that consumption.
+
+The flip side of that, you look at, like, real corporate America, right?
+
+And it's, you know, everyone here by definition almost, by coming to this conference, probably more AI forward than the average person.
+
+That is not the real world.
+
+And just like aligned to that fact, aligned to the fact that most people have used ChatDpt or Claude a little bit, and they're like, I don't really know.
+
+And you put that in the corporate environment, people are very worried about cybersecurity, people are very worried about IP.
+
+Like the whole thing about like, I don't want to ship off all my IP to someone else, it's very real.
+
+And so it very well could be the case that if some of the near-term buyers go away, which I do actually think will happen.
+
+You know, I love Elon's guppy level deaf comment, it's a good term.
+
+I think that more applies to some of those subs groups.
+
+That very well could be replaced by other people saying like,
+
+I actually am going to need more compute, in some cases more compute for themselves.
+
+You know, most corporates do not, you know, rent their own data center space, do not buy their own GPUs, but they're definitely thinking about it.
+
+And so it's not as clear to me as like, oh, a lot of the demand is driven by VCs, and so we're all screwed when they all die inevitably, because there's a lot of real world that it's just, it's very early on, man, yeah.
+
+It was, we built a lot of fiber.
+
+All of the fiber did eventually get used, but a lot of companies died before they were profitable.
+
+Yeah, there are analogs to that as well.
+
+They're not perfectly analogs, of course, because fiber is a relatively narrow use case.
+
+But yeah, there's...
+
+There's a lot of reasons to believe that there's a short supply, at least in the near term.
+
+But extending like three or four years out, like that's a long time to where we are right now.
+
+There's a lot of variance in that.
+
+We talked about one last rapid fire question.
+
+We talked about where there might be value created and potential value to accrue in AI.
+
+What do you think is one bet that is a surefire way to lose money in AI?
+
+I don't know, I don't think about that reality.
+
+What is a way to lose?
+
+We generally spend our time thinking about how do we find and back the next founders to create value.
+
+So we don't think a ton about how are we gonna lose money.
+
+And if we do, it's okay.
+
+It was worth taking the shot most times.
+
+Yeah, I don't know.
+
+It's like kind of, what are all the ways in which you could cause harm to yourself?
+
+It's like, well, there's a lot.
+
+I've just started to think about them.
+
+So, yeah, I don't know if I can answer that question, actually.
+
+Great.
+
+Yeah.
+
+Well, that's all the time we have.
+
+Please help me give a round of applause to Will and Lauren.
+
+Thank you so much for joining us today.
