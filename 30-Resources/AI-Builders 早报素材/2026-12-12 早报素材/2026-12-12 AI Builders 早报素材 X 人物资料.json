@@ -1,0 +1,82 @@
+{
+ "swyx": {
+  "name": "Swyx",
+  "handle": "swyx",
+  "bio": "achieve ambition with intentionality, intensity, integrity & insanity.\n\naffiliations:\n- @smol_ai\n- @cognition\n- @temporalio\n- @aidotengineer\n- @latentspacepod"
+ },
+ "joshwoodward": {
+  "name": "Josh Woodward",
+  "handle": "joshwoodward",
+  "bio": "VP, @Google @GoogleLabs @GeminiApp @GoogleAIStudio"
+ },
+ "bcherny": {
+  "name": "Boris Cherny",
+  "handle": "bcherny",
+  "bio": "Claude @anthropicai"
+ },
+ "thsottiaux": {
+  "name": "Thibault Sottiaux",
+  "handle": "thsottiaux",
+  "bio": "Codex & ChatGPT @OpenAI"
+ },
+ "petergyang": {
+  "name": "Peter Yang",
+  "handle": "petergyang",
+  "bio": "Practical AI tutorials and interviews for busy people | Get my best AI skills and guides at https://t.co/6VAA6p81x6"
+ },
+ "thenanyu": {
+  "name": "Nan Yu",
+  "handle": "thenanyu",
+  "bio": "codex @openai. prev @linear"
+ },
+ "realmadhuguru": {
+  "name": "Madhu Guru",
+  "handle": "realmadhuguru",
+  "bio": "Sr Director, AI at Meta; Prev: Google - Led Gemini, Veo, Nano Banana."
+ },
+ "amasad": {
+  "name": "Amjad Masad",
+  "handle": "amasad",
+  "bio": "ceo @replit. civilizationist"
+ },
+ "rauchg": {
+  "name": "Guillermo Rauch",
+  "handle": "rauchg",
+  "bio": "@vercel CEO"
+ },
+ "levie": {
+  "name": "Aaron Levie",
+  "handle": "levie",
+  "bio": "ceo @box - your business lives in content. unleash it with AI"
+ },
+ "garrytan": {
+  "name": "Garry Tan",
+  "handle": "garrytan",
+  "bio": "President & CEO @ycombinator —Founder @garryslist—Creator of GStack & GBrain—designer/engineer who helps founders—SF Dem accelerating the boom loop"
+ },
+ "mattturck": {
+  "name": "Matt Turck",
+  "handle": "mattturck",
+  "bio": "VC at @FirstMarkCap.  Host: MAD Podcast; Organizer: Data Driven NYC, Author: MAD Landscape."
+ },
+ "nikunj": {
+  "name": "Nikunj Kothari",
+  "handle": "nikunj",
+  "bio": "partner @fpvventures - investing in seed/A. previous: early hire @meter, @opendoor, @atlassian & others. love @shimoleejhaveri + 👦👧"
+ },
+ "steipete": {
+  "name": "Peter Steinberger",
+  "handle": "steipete",
+  "bio": "Polyagentmorous ClawFather. Came back from retirement to mess with AI and help a lobster take over the world.\n@OpenClaw🦞 + @OpenAI"
+ },
+ "danshipper": {
+  "name": "Dan Shipper",
+  "handle": "danshipper",
+  "bio": "ceo @every | the only subscription you need to stay at the edge of AI"
+ },
+ "claudeai": {
+  "name": "Claude",
+  "handle": "claudeai",
+  "bio": "Claude is an AI assistant built by @anthropicai to be safe, accurate, and secure. Talk to Claude on https://t.co/ZhTwG8d1e5 or download the app."
+ }
+}
