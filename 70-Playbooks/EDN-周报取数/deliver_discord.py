@@ -1,63 +1,80 @@
 #!/usr/bin/env python3
-"""EDN 周报 2026-12-16 交付：Discord 唯一可用通道（飞书凭证租户侧失效）"""
-import json, re, pathlib, requests
+"""Deliver the EDN weekly report to Discord (Feishu app is tenant-side revoked).
 
-REPORT = pathlib.Path('/root/.hermes/cron/output/edn-insight-data/2026-12-16-report.md')
-ATTACH = pathlib.Path('/tmp/edn-week/EDN-Market-Insight-2026-12-16.md')
-ATTACH.write_bytes(REPORT.read_bytes())
+Uses pure ASCII attachment filename (Discord strips non-ASCII from names),
+keeps `content` under the 2000-char limit, and verifies by reading the
+message back + byte-comparing the attachment.
+"""
+import json
+import os
+import re
+import sys
+from pathlib import Path
 
-tok = re.search(r'^DISCORD_BOT_TOKEN=(.+)$',
-                pathlib.Path('/root/.hermes/.env').read_text(errors='ignore'), re.M).group(1).strip().strip('"').strip("'")
-CH = '1501885611726999752'   # hermes-anounce
+import requests
 
-SUMMARY = """**EDN 市场洞察周报 2026-12-16**（覆盖 12-09~12-16）｜80 条证据｜11/11 核心厂商｜H1=55
-**本周 3 个关键信号**
-1. **华为 xFlow 给出「跨厂商统一定界」的第一个量化对标值**：跨 DC、跨厂商故障定界从 >3 小时压到 1 分钟（H1）。这是本周对 EDN S1 唯一的正面竞争坐标 —— EDN 必须本季度内拿到自己的跨厂商 MTTD/MTTR 数字。
-2. **Agentic Ops 的行业共识是「分级授权 + 审计留痕」，不是全自动**：Marvis 逐项授权、Crimson Ray 定位「人工治理下的智能体安全运营」、NetClaw 2.0 强制审核留痕、Nile 端口默认关闭 —— 四条独立路径撞到同一堵墙。EDN 做 Agentic Mesh 若押全自动会孤立。
-3. **增量预算在「承接存量 + 渐进更新」，不在新建 AI 集群**：IDC 非数据中心以太网段 +19% 至 70 亿美元；Cisco 估算临近停服设备更新机会逾 1,000 亿美元；ISG 发现企业偏好能承接存量的托管伙伴。企业存量异构 = EDN 基本盘。
+DAY = sys.argv[1] if len(sys.argv) > 1 else "2026-12-23"
+CHANNEL = "1501885611726999752"  # hermes-anounce
+OUT = "/root/.hermes/cron/output/edn-insight-data"
+
+tok = None
+for line in Path("/root/.hermes/.env").read_text(errors="ignore").splitlines():
+    m = re.match(r"^DISCORD_BOT_TOKEN=(.+)$", line.strip())
+    if m:
+        tok = m.group(1).strip().strip('"').strip("'")
+H = {"Authorization": f"Bot {tok}", "User-Agent": "DiscordBot (https://github.com/hermes,1.0)"}
+
+summary = """**EDN 市场洞察周报 2026-12-23（周三）**
+
+🔴 **本周 0 飞书投递**（连续第 3 周）。应用 `cli_a6fc25021df8d013` 租户侧授权失效：fetch / create / append 三条探针全败 20009，tenant token 10014。`lark-cli auth status` 的 `bot: ready` 是假绿灯。**需 owner 在 ruijie.feishu.cn 开放平台确认应用仍安装且已发布，或换新 app_id/app_secret** —— agent 无法代办。本报告改由 Discord 送达，完整报告见附件。
+
+**本周 3 个最关键厂商动作**
+1. **Fortinet FortiAgent**（12-17）把 NOC/SOC 调查、根因、变更并入同一工作区，但遥测**只收自家 Fortinet 产品** → agentic ops 底座封闭性坐实
+2. **华为 NetMaster 2.0**（12-21）故障自闭环由无线扩到有线+认证；广东移动案例 VIP 投诉 -24.5%、Mobily 定界准确率 60%→90% → 效果数字先到，结算未到
+3. **Palo Alto 拟收购 Clutch Security**（12-17）建 Identity Lineage Graph，串联 Agent + 人类委托链 + 机器身份 → agent 正式成为网络策略主体
 
 **对 EDN 最重要的启示**
-> 跨厂商治理层是本周唯一确认的市场空白：跨厂商 PQC 状态 + agent 审计回放 + 管理面健康度 + NHI 身份治理，每家在自家内都能做，但**只有不拥有硬件的平台能做跨厂商版** —— 而华为/Cisco/HPE/新华三都在往「统一自家」走，不会主动做。这正好落在 EDN S1 数据平台 + S2 策略编排的组合上，且 4 月安全 SD-WAN 与 9 月 Mesh 之间有空档。建议本季度三件事：① 建跨厂商定界基线；② agent 治理面写成设计约束不是功能需求；③ S1 数据平台加 PQC/管理面/审计三类 schema。
+全行业 85 条证据里，**效果数字满地、效果定价合同零份**——计费全是消耗计量（按 Token、FortiCare 每月 200 万 Token）。同时没有任何一家公布跨厂商设备兼容矩阵。这两件事就是 EDN 的空位：别人在争 agent 功能，**EDN 该争「我管得住哪些设备」+「我能证明什么结果」**。
+**本周动作**：① 出《Outcome Meter 规格 v0.1》——把 S4 遥测映射到 3 个可签字业务指标（会议质差率/MTTR/分支可用性），含基线协议与争议处理，本季度可交付，不等 9 月 Mesh；② 发布《EDN 多厂商兼容矩阵 v0.1》——窗口按季度算，新华三灵犀已跨域统一监测（12-18）但未公开兼容矩阵；③ S2 策略模型新增 Agent 维度；④ S1 开放只读 MCP 端点。
 
-**本轮唯一的跨厂商独占叙事窗口**：PQC 正在进入设备软件版本表（Cisco IOS XE 26.2/27.1、华为原生 QKD、Fortinet 量子就绪），但每家只能讲自己家 —— 「你所有厂商的密码敏捷性状态在这一个平台上」目前无人占位。
+📎 完整报告（42,135 字符 / 85 条带链接证据 / 9 节 / 11 家核心厂商）见附件
+📁 数据资产 `/root/.hermes/cron/output/edn-insight-data/2026-12-23.json`（138 KB）
+📁 原始证据 `.../2026-12-23-partial/`（task-A/B/C.md）
+🔗 飞书长住文档 https://ruijie.feishu.cn/docx/Qe1dd7O7XoCAZ9xBeNUc3meLnch （本轮 20009 未写入）"""
 
-🔴 **本周 0 飞书投递**：应用 cli_a6fc25021df8d013 租户侧失效（20009/10014，bot 与 fallback 路径均不可用，首次 2026-12-02），已改由 Discord 投递本报告全文附件。待办：开放平台确认该应用仍安装且已发布，或提供新 app_id/secret。
-📄 完整报告见附件｜数据资产：/root/.hermes/cron/output/edn-insight-data/2026-12-16.json"""
+assert len(summary) <= 2000, f"summary too long: {len(summary)}"
 
-assert len(SUMMARY) < 2000, f'summary too long: {len(SUMMARY)}'
+src = os.path.join(OUT, f"{DAY}-report.md")
+att = f"/tmp/EDN-Market-Insight-{DAY}.md"
+shutil_copy = Path(src).read_bytes()
+Path(att).write_bytes(shutil_copy)
 
-H = {'Authorization': f'Bot {tok}', 'User-Agent': 'DiscordBot (https://github.com/hermes,1.0)'}
-with open(ATTACH, 'rb') as f:
-    r = requests.post(f'https://discord.com/api/v10/channels/{CH}/messages', headers=H,
-                      files={'files[0]': (ATTACH.name, f, 'text/markdown')},
-                      data={'content': SUMMARY}, timeout=90)
-print('POST status', r.status_code)
-mid = r.json().get('id')
-if not mid:
-    print(r.text[:800]); raise SystemExit(1)
+with open(att, "rb") as f:
+    r = requests.post(
+        f"https://discord.com/api/v10/channels/{CHANNEL}/messages",
+        headers=H,
+        files={"files[0]": (os.path.basename(att), f, "text/markdown")},
+        data={"content": summary},
+        timeout=90,
+    )
+if r.status_code not in (200, 201):
+    print("POST FAILED", r.status_code, r.text[:600])
+    sys.exit(1)
+mid = r.json()["id"]
 
-# 回读验证：消息 id + 附件字节与本地一致
-m = requests.get(f'https://discord.com/api/v10/channels/{CH}/messages/{mid}', headers=H, timeout=60).json()
-att = m.get('attachments', [])
-a = requests.get(att[0]['url'], headers=H, timeout=60).content
-local = REPORT.read_bytes()
-ok_bytes = (a == local)
-print(json.dumps({
-    'message_id': mid,
-    'channel_id': CH,
-    'content_len': len(m.get('content') or ''),
-    'attach_name': att[0].get('filename'),
-    'attach_size': att[0].get('size'),
-    'local_size': len(local),
-    'bytes_match': ok_bytes,
-    'verified': bool(mid) and ok_bytes and len(m.get('content') or '') > 500,
-}, ensure_ascii=False, indent=2))
+# verify: message exists + attachment bytes identical
+m = requests.get(f"https://discord.com/api/v10/channels/{CHANNEL}/messages/{mid}", headers=H, timeout=60).json()
+att_url = (m.get("attachments") or [{}])[0].get("url")
+a = requests.get(att_url, headers=H, timeout=90).content
+same = a == shutil_copy
 
-json.dump({
-    'channel': 'discord', 'channel_id': CH, 'channel_name': 'hermes-anounce',
-    'message_id': mid, 'method': 'Discord REST API POST multipart (content + markdown attachment)',
-    'attached_file': ATTACH.name, 'attached_size': len(local),
-    'verified': ok_bytes,
-    'verification_method': 'GET /channels/{id}/messages/{mid} -> id match + content_len ' + str(len(m.get('content') or '')) + ' + attachment byte-compare',
-    'delivered_at': '2026-12-16T08:5x CST',
-}, open('/tmp/edn-week/discord_delivery.json', 'w'), ensure_ascii=False, indent=2)
+out = {
+    "channel_id": CHANNEL, "message_id": mid,
+    "content_chars": len(summary),
+    "attachment_name": (m.get("attachments") or [{}])[0].get("filename"),
+    "attachment_bytes_remote": len(a), "attachment_bytes_local": len(shutil_copy),
+    "attachment_identical": same,
+    "verified": bool(mid) and same and (m.get("attachments") or []) != [],
+}
+print(json.dumps(out, ensure_ascii=False, indent=2))
+Path(f"/tmp/edn-discord-{DAY}.json").write_text(json.dumps(out, ensure_ascii=False))
