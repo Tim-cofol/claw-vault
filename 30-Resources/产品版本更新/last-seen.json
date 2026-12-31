@@ -1,0 +1,95 @@
+{
+  "updated_at": "2026-12-31T08:35:00+08:00",
+  "baseline_initialized": "2026-12-31",
+  "products": {
+    "hermes-agent": {
+      "name": "Hermes Agent",
+      "latest_version": "v1.1.2",
+      "release_date": "2026-12-28",
+      "release_note_date": "2026-12-27",
+      "published_at_utc": "2026-12-28T02:40:07Z",
+      "latest_prerelease": "canary.20261230T064714Z-v1.1.2",
+      "latest_prerelease_date": "2026-12-30",
+      "local_version": "v1.1.2 (d8778557d325)",
+      "url": "https://github.com/NousResearch/hermes-agent/releases/tag/v1.1.2"
+    },
+    "openclaw": {
+      "name": "OpenClaw",
+      "latest_version": "v2026.12.23",
+      "release_date": "2026-12-29",
+      "published_at_utc": "2026-12-29T06:20:53Z",
+      "latest_prerelease": "v2026.12.24-beta.3",
+      "latest_prerelease_date": "2026-12-29",
+      "local_version": null,
+      "url": "https://github.com/openclaw/openclaw/releases/tag/v2026.12.23"
+    },
+    "chatgpt-app": {
+      "name": "ChatGPT App",
+      "latest_version": "2026-12-23",
+      "release_date": "2026-12-23",
+      "latest_entry_title": "Add sound to your projects in ChatGPT and Codex",
+      "local_version": null,
+      "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes"
+    },
+    "claude-code": {
+      "name": "Claude Code",
+      "latest_version": "v2.1.358",
+      "release_date": "2026-12-24",
+      "published_at_utc": "2026-12-24T03:55:01Z",
+      "local_version": "2.1.309",
+      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.358"
+    },
+    "grok": {
+      "name": "Grok",
+      "latest_version": "Build 2.0.31 / Bot 2026-12-20 / API 2026-12-14 / Web 2026-10-03",
+      "release_date": "2026-12-29",
+      "channels": {
+        "grok-build": {
+          "latest_version": "2.0.31",
+          "release_date": "2026-12-29",
+          "url": "https://grok.com/product/build/changelog"
+        },
+        "grok-build-desktop": {
+          "latest_version": "3.36",
+          "release_date": "2026-12-23",
+          "url": "https://grok.com/product/build/changelog"
+        },
+        "grok-bot": {
+          "latest_version": "2026-12-20 (Desktop 1.14.0+)",
+          "release_date": "2026-12-20",
+          "url": "https://grok.com/product/bot/changelog"
+        },
+        "grok-api": {
+          "latest_version": "2026-12-14 (Ramp limits)",
+          "release_date": "2026-12-14",
+          "url": "https://docs.grok.com/developers/release-notes"
+        },
+        "grok-web": {
+          "latest_version": "2026-10-03 (Grok 4.7)",
+          "release_date": "2026-10-03",
+          "url": "https://grok.com/product/grok/changelog"
+        }
+      },
+      "local_version": null,
+      "url": "https://grok.com/product/changelog"
+    },
+    "multica": {
+      "name": "Multica",
+      "latest_version": "v0.19.1",
+      "release_date": "2026-12-30",
+      "published_at_utc": "2026-12-30T10:16:55Z",
+      "local_version": "0.19.1 (54933bffa)",
+      "url": "https://github.com/multica-ai/multica/releases/tag/v0.19.1"
+    },
+    "orca": {
+      "name": "Orca",
+      "latest_version": "v1.4.328",
+      "release_date": "2026-12-30",
+      "published_at_utc": "2026-12-30T14:57:26Z",
+      "latest_prerelease": "android-v0.0.89",
+      "latest_prerelease_date": "2026-12-30",
+      "local_version": "1.4.327",
+      "url": "https://github.com/stablyai/orca/releases/tag/v1.4.328"
+    }
+  }
+}
